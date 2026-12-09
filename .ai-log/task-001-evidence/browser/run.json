@@ -1,0 +1,674 @@
+{
+  "viewportChecks": [
+    {
+      "file": "mobile.html",
+      "title": "IFinance — веб-макет",
+      "sections": {
+        "Главная": true,
+        "История": true,
+        "Графики": true,
+        "Настройки и профиль": true
+      },
+      "viewport": {
+        "width": 390,
+        "height": 667,
+        "scrollWidth": 375,
+        "scrollHeight": 1321,
+        "horizontalOverflow": false
+      },
+      "background": "rgba(0, 0, 0, 0)",
+      "accent": "#168C88",
+      "navigation": {
+        "label": "Разделы мобильной версии",
+        "x": 0,
+        "y": 583,
+        "width": 375,
+        "height": 84,
+        "position": "fixed"
+      },
+      "coin": {
+        "src": "coin.svg",
+        "complete": true,
+        "naturalWidth": 150
+      },
+      "sampleControls": [
+        {
+          "tag": "BUTTON",
+          "text": "Новая операция",
+          "bg": "rgb(22, 140, 136)",
+          "color": "rgb(6, 16, 15)",
+          "border": "10px"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Последние 7 дней⌄",
+          "bg": "rgb(255, 255, 255)",
+          "color": "rgb(117, 132, 129)",
+          "border": "8px"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Все операции  →",
+          "bg": "rgb(255, 255, 255)",
+          "color": "rgb(81, 97, 94)",
+          "border": "10px"
+        }
+      ],
+      "links": [
+        {
+          "text": "IFinance\nЛИЧНЫЕ ФИНАНСЫ",
+          "href": "web.html"
+        },
+        {
+          "text": "Новая операция",
+          "href": null
+        },
+        {
+          "text": "Последние 7 дней⌄",
+          "href": null
+        },
+        {
+          "text": "Все операции  →",
+          "href": null
+        },
+        {
+          "text": "Главная",
+          "href": "#home"
+        },
+        {
+          "text": "История",
+          "href": "#history"
+        },
+        {
+          "text": "Графики",
+          "href": "#charts"
+        },
+        {
+          "text": "Настройки и профиль",
+          "href": "#settings"
+        }
+      ],
+      "activations": [
+        {
+          "section": "Главная",
+          "found": true,
+          "active": "page",
+          "visiblePanel": true,
+          "heading": "Главная",
+          "fields": [],
+          "buttons": [
+            {
+              "text": "Новая операция",
+              "bg": "rgb(22, 140, 136)",
+              "color": "rgb(6, 16, 15)",
+              "border": "10px"
+            },
+            {
+              "text": "Последние 7 дней⌄",
+              "bg": "rgb(255, 255, 255)",
+              "color": "rgb(117, 132, 129)",
+              "border": "8px"
+            },
+            {
+              "text": "Все операции  →",
+              "bg": "rgb(255, 255, 255)",
+              "color": "rgb(81, 97, 94)",
+              "border": "10px"
+            }
+          ],
+          "url": "file:///home/sakura/.codex/worktrees/20261209-222954-3f486c0a/iFinance/work/task-001/web.html#home"
+        },
+        {
+          "section": "История",
+          "found": true,
+          "active": "page",
+          "visiblePanel": true,
+          "heading": "История",
+          "fields": [
+            {
+              "label": "Период",
+              "tag": "INPUT",
+              "bg": "rgb(255, 255, 255)",
+              "border": "10px"
+            },
+            {
+              "label": "Источник средств",
+              "tag": "SELECT",
+              "bg": "rgb(255, 255, 255)",
+              "border": "10px"
+            },
+            {
+              "label": "Категория",
+              "tag": "SELECT",
+              "bg": "rgb(255, 255, 255)",
+              "border": "10px"
+            }
+          ],
+          "buttons": [
+            {
+              "text": "＋ Новая операция",
+              "bg": "rgb(22, 140, 136)",
+              "color": "rgb(6, 16, 15)",
+              "border": "10px"
+            },
+            {
+              "text": "Фильтры ⌄",
+              "bg": "rgb(255, 255, 255)",
+              "color": "rgb(81, 97, 94)",
+              "border": "10px"
+            }
+          ],
+          "url": "file:///home/sakura/.codex/worktrees/20261209-222954-3f486c0a/iFinance/work/task-001/web.html#history"
+        },
+        {
+          "section": "Графики",
+          "found": true,
+          "active": "page",
+          "visiblePanel": true,
+          "heading": "Графики",
+          "fields": [
+            {
+              "label": "Период",
+              "tag": "SELECT",
+              "bg": "rgb(255, 255, 255)",
+              "border": "10px"
+            }
+          ],
+          "buttons": [
+            {
+              "text": "Декабрь 2026⌄",
+              "bg": "rgb(255, 255, 255)",
+              "color": "rgb(81, 97, 94)",
+              "border": "10px"
+            },
+            {
+              "text": "Этот месяц⌄",
+              "bg": "rgb(255, 255, 255)",
+              "color": "rgb(117, 132, 129)",
+              "border": "8px"
+            }
+          ],
+          "url": "file:///home/sakura/.codex/worktrees/20261209-222954-3f486c0a/iFinance/work/task-001/web.html#charts"
+        },
+        {
+          "section": "Настройки и профиль",
+          "found": true,
+          "active": "page",
+          "visiblePanel": true,
+          "heading": "Настройки и профиль",
+          "fields": [
+            {
+              "label": "Имя",
+              "tag": "INPUT",
+              "bg": "rgb(255, 255, 255)",
+              "border": "9px"
+            },
+            {
+              "label": "Электронная почта",
+              "tag": "INPUT",
+              "bg": "rgb(255, 255, 255)",
+              "border": "9px"
+            },
+            {
+              "label": "Основная валюта",
+              "tag": "SELECT",
+              "bg": "rgb(255, 255, 255)",
+              "border": "9px"
+            }
+          ],
+          "buttons": [
+            {
+              "text": "Сохранить изменения",
+              "bg": "rgb(22, 140, 136)",
+              "color": "rgb(6, 16, 15)",
+              "border": "10px"
+            },
+            {
+              "text": "Отменить",
+              "bg": "rgb(255, 255, 255)",
+              "color": "rgb(81, 97, 94)",
+              "border": "10px"
+            },
+            {
+              "text": "Сохранить",
+              "bg": "rgb(22, 140, 136)",
+              "color": "rgb(6, 16, 15)",
+              "border": "10px"
+            }
+          ],
+          "url": "file:///home/sakura/.codex/worktrees/20261209-222954-3f486c0a/iFinance/work/task-001/web.html#settings"
+        }
+      ]
+    },
+    {
+      "file": "web.html",
+      "title": "IFinance — веб-макет",
+      "sections": {
+        "Главная": true,
+        "История": true,
+        "Графики": true,
+        "Настройки и профиль": true
+      },
+      "viewport": {
+        "width": 1365,
+        "height": 900,
+        "scrollWidth": 1350,
+        "scrollHeight": 1029,
+        "horizontalOverflow": false
+      },
+      "background": "rgba(0, 0, 0, 0)",
+      "accent": "#168C88",
+      "navigation": {
+        "label": "Разделы",
+        "x": 18,
+        "y": 131,
+        "width": 207,
+        "height": 199,
+        "position": "static"
+      },
+      "coin": {
+        "src": "coin.svg",
+        "complete": true,
+        "naturalWidth": 150
+      },
+      "sampleControls": [
+        {
+          "tag": "BUTTON",
+          "text": "◷   Декабрь 2026  ⌄",
+          "bg": "rgb(255, 255, 255)",
+          "color": "rgb(95, 112, 109)",
+          "border": "10px"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Уведомления",
+          "bg": "rgb(255, 255, 255)",
+          "color": "rgb(95, 112, 109)",
+          "border": "10px"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Новая операция",
+          "bg": "rgb(22, 140, 136)",
+          "color": "rgb(6, 16, 15)",
+          "border": "10px"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Последние 7 дней⌄",
+          "bg": "rgb(255, 255, 255)",
+          "color": "rgb(117, 132, 129)",
+          "border": "8px"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Все операции  →",
+          "bg": "rgb(255, 255, 255)",
+          "color": "rgb(81, 97, 94)",
+          "border": "10px"
+        }
+      ],
+      "links": [
+        {
+          "text": "IFinance\nЛИЧНЫЕ ФИНАНСЫ",
+          "href": "web.html"
+        },
+        {
+          "text": "Главная",
+          "href": "#home"
+        },
+        {
+          "text": "История",
+          "href": "#history"
+        },
+        {
+          "text": "Графики",
+          "href": "#charts"
+        },
+        {
+          "text": "Настройки и профиль",
+          "href": "#settings"
+        },
+        {
+          "text": "◷   Декабрь 2026  ⌄",
+          "href": null
+        },
+        {
+          "text": "Уведомления",
+          "href": null
+        },
+        {
+          "text": "Новая операция",
+          "href": null
+        },
+        {
+          "text": "Последние 7 дней⌄",
+          "href": null
+        },
+        {
+          "text": "Все операции  →",
+          "href": null
+        }
+      ],
+      "activations": [
+        {
+          "section": "Главная",
+          "found": true,
+          "active": "page",
+          "visiblePanel": true,
+          "heading": "Главная",
+          "fields": [],
+          "buttons": [
+            {
+              "text": "Новая операция",
+              "bg": "rgb(22, 140, 136)",
+              "color": "rgb(6, 16, 15)",
+              "border": "10px"
+            },
+            {
+              "text": "Последние 7 дней⌄",
+              "bg": "rgb(255, 255, 255)",
+              "color": "rgb(117, 132, 129)",
+              "border": "8px"
+            },
+            {
+              "text": "Все операции  →",
+              "bg": "rgb(255, 255, 255)",
+              "color": "rgb(81, 97, 94)",
+              "border": "10px"
+            }
+          ],
+          "url": "file:///home/sakura/.codex/worktrees/20261209-222954-3f486c0a/iFinance/work/task-001/web.html#home"
+        },
+        {
+          "section": "История",
+          "found": true,
+          "active": "page",
+          "visiblePanel": true,
+          "heading": "История",
+          "fields": [
+            {
+              "label": "Период",
+              "tag": "INPUT",
+              "bg": "rgb(255, 255, 255)",
+              "border": "10px"
+            },
+            {
+              "label": "Источник средств",
+              "tag": "SELECT",
+              "bg": "rgb(255, 255, 255)",
+              "border": "10px"
+            },
+            {
+              "label": "Категория",
+              "tag": "SELECT",
+              "bg": "rgb(255, 255, 255)",
+              "border": "10px"
+            }
+          ],
+          "buttons": [
+            {
+              "text": "＋ Новая операция",
+              "bg": "rgb(22, 140, 136)",
+              "color": "rgb(6, 16, 15)",
+              "border": "10px"
+            },
+            {
+              "text": "Фильтры ⌄",
+              "bg": "rgb(255, 255, 255)",
+              "color": "rgb(81, 97, 94)",
+              "border": "10px"
+            }
+          ],
+          "url": "file:///home/sakura/.codex/worktrees/20261209-222954-3f486c0a/iFinance/work/task-001/web.html#history"
+        },
+        {
+          "section": "Графики",
+          "found": true,
+          "active": "page",
+          "visiblePanel": true,
+          "heading": "Графики",
+          "fields": [
+            {
+              "label": "Период",
+              "tag": "SELECT",
+              "bg": "rgb(255, 255, 255)",
+              "border": "10px"
+            }
+          ],
+          "buttons": [
+            {
+              "text": "Декабрь 2026⌄",
+              "bg": "rgb(255, 255, 255)",
+              "color": "rgb(81, 97, 94)",
+              "border": "10px"
+            },
+            {
+              "text": "Этот месяц⌄",
+              "bg": "rgb(255, 255, 255)",
+              "color": "rgb(117, 132, 129)",
+              "border": "8px"
+            }
+          ],
+          "url": "file:///home/sakura/.codex/worktrees/20261209-222954-3f486c0a/iFinance/work/task-001/web.html#charts"
+        },
+        {
+          "section": "Настройки и профиль",
+          "found": true,
+          "active": "page",
+          "visiblePanel": true,
+          "heading": "Настройки и профиль",
+          "fields": [
+            {
+              "label": "Имя",
+              "tag": "INPUT",
+              "bg": "rgb(255, 255, 255)",
+              "border": "9px"
+            },
+            {
+              "label": "Электронная почта",
+              "tag": "INPUT",
+              "bg": "rgb(255, 255, 255)",
+              "border": "9px"
+            },
+            {
+              "label": "Основная валюта",
+              "tag": "SELECT",
+              "bg": "rgb(255, 255, 255)",
+              "border": "9px"
+            }
+          ],
+          "buttons": [
+            {
+              "text": "Сохранить изменения",
+              "bg": "rgb(22, 140, 136)",
+              "color": "rgb(6, 16, 15)",
+              "border": "10px"
+            },
+            {
+              "text": "Отменить",
+              "bg": "rgb(255, 255, 255)",
+              "color": "rgb(81, 97, 94)",
+              "border": "10px"
+            },
+            {
+              "text": "Сохранить",
+              "bg": "rgb(22, 140, 136)",
+              "color": "rgb(6, 16, 15)",
+              "border": "10px"
+            }
+          ],
+          "url": "file:///home/sakura/.codex/worktrees/20261209-222954-3f486c0a/iFinance/work/task-001/web.html#settings"
+        }
+      ]
+    },
+    {
+      "file": "approval.html",
+      "title": "IFinance — лист согласования",
+      "sections": {
+        "Главная": true,
+        "История": true,
+        "Графики": true,
+        "Настройки и профиль": true
+      },
+      "viewport": {
+        "width": 1365,
+        "height": 900,
+        "scrollWidth": 1350,
+        "scrollHeight": 992,
+        "horizontalOverflow": false
+      },
+      "background": "rgb(238, 243, 241)",
+      "accent": "#168C88",
+      "navigation": null,
+      "coin": {
+        "src": "coin.svg",
+        "complete": true,
+        "naturalWidth": 150
+      },
+      "sampleControls": [],
+      "links": [
+        {
+          "text": "Открыть мобильный макет",
+          "href": "mobile.html"
+        },
+        {
+          "text": "Открыть веб-макет",
+          "href": "web.html"
+        }
+      ],
+      "activations": [
+        {
+          "section": "Главная",
+          "found": false,
+          "active": null,
+          "visiblePanel": false,
+          "heading": "Лист согласования",
+          "fields": [],
+          "buttons": [],
+          "url": "file:///home/sakura/.codex/worktrees/20261209-222954-3f486c0a/iFinance/work/task-001/approval.html"
+        },
+        {
+          "section": "История",
+          "found": false,
+          "active": null,
+          "visiblePanel": false,
+          "heading": "Лист согласования",
+          "fields": [],
+          "buttons": [],
+          "url": "file:///home/sakura/.codex/worktrees/20261209-222954-3f486c0a/iFinance/work/task-001/approval.html"
+        },
+        {
+          "section": "Графики",
+          "found": false,
+          "active": null,
+          "visiblePanel": false,
+          "heading": "Лист согласования",
+          "fields": [],
+          "buttons": [],
+          "url": "file:///home/sakura/.codex/worktrees/20261209-222954-3f486c0a/iFinance/work/task-001/approval.html"
+        },
+        {
+          "section": "Настройки и профиль",
+          "found": false,
+          "active": null,
+          "visiblePanel": false,
+          "heading": "Лист согласования",
+          "fields": [],
+          "buttons": [],
+          "url": "file:///home/sakura/.codex/worktrees/20261209-222954-3f486c0a/iFinance/work/task-001/approval.html"
+        }
+      ]
+    }
+  ],
+  "browser": "Thorium headless / CDP",
+  "sandboxFlags": "--no-sandbox not used",
+  "consoleErrors": [],
+  "assertions": [
+    {
+      "name": "mobile.html: четыре названия разделов",
+      "status": "PASS",
+      "details": "{\"Главная\":true,\"История\":true,\"Графики\":true,\"Настройки и профиль\":true}"
+    },
+    {
+      "name": "mobile.html: все разделы активируются и показывают панель",
+      "status": "PASS",
+      "details": "[{\"section\":\"Главная\",\"found\":true,\"active\":\"page\",\"visiblePanel\":true,\"heading\":\"Главная\",\"fields\":[],\"buttons\":[{\"text\":\"Новая операция\",\"bg\":\"rgb(22, 140, 136)\",\"color\":\"rgb(6, 16, 15)\",\"border\":\"10px\"},{\"text\":\"Последние 7 дней⌄\",\"bg\":\"rgb(255, 255, 255)\",\"color\":\"rgb(117, 132, 129)\",\"border\":\"8px\"},{\"text\":\"Все операции  →\",\"bg\":\"rgb(255, 255, 255)\",\"color\":\"rgb(81, 97, 94)\",\"border\":\"10px\"}],\"url\":\"file:///home/sakura/.codex/worktrees/20261209-222954-3f486c0a/iFinance/work/task-001/web.html#home\"},{\"section\":\"История\",\"found\":true,\"active\":\"page\",\"visiblePanel\":true,\"heading\":\"История\",\"fields\":[{\"label\":\"Период\",\"tag\":\"INPUT\",\"bg\":\"rgb(255, 255, 255)\",\"border\":\"10px\"},{\"label\":\"Источник средств\",\"tag\":\"SELECT\",\"bg\":\"rgb(255, 255, 255)\",\"border\":\"10px\"},{\"label\":\"Категория\",\"tag\":\"SELECT\",\"bg\":\"rgb(255, 255, 255)\",\"border\":\"10px\"}],\"buttons\":[{\"text\":\"＋ Новая операция\",\"bg\":\"rgb(22, 140, 136)\",\"color\":\"rgb(6, 16, 15)\",\"border\":\"10px\"},{\"text\":\"Фильтры ⌄\",\"bg\":\"rgb(255, 255, 255)\",\"color\":\"rgb(81, 97, 94)\",\"border\":\"10px\"}],\"url\":\"file:///home/sakura/.codex/worktrees/20261209-222954-3f486c0a/iFinance/work/task-001/web.html#history\"},{\"section\":\"Графики\",\"found\":true,\"active\":\"page\",\"visiblePanel\":true,\"heading\":\"Графики\",\"fields\":[{\"label\":\"Период\",\"tag\":\"SELECT\",\"bg\":\"rgb(255, 255, 255)\",\"border\":\"10px\"}],\"buttons\":[{\"text\":\"Декабрь 2026⌄\",\"bg\":\"rgb(255, 255, 255)\",\"color\":\"rgb(81, 97, 94)\",\"border\":\"10px\"},{\"text\":\"Этот месяц⌄\",\"bg\":\"rgb(255, 255, 255)\",\"color\":\"rgb(117, 132, 129)\",\"border\":\"8px\"}],\"url\":\"file:///home/sakura/.codex/worktrees/20261209-222954-3f486c0a/iFinance/work/task-001/web.html#charts\"},{\"section\":\"Настройки и профиль\",\"found\":true,\"active\":\"page\",\"visiblePanel\":true,\"heading\":\"Настройки и профиль\",\"fields\":[{\"label\":\"Имя\",\"tag\":\"INPUT\",\"bg\":\"rgb(255, 255, 255)\",\"border\":\"9px\"},{\"label\":\"Электронная почта\",\"tag\":\"INPUT\",\"bg\":\"rgb(255, 255, 255)\",\"border\":\"9px\"},{\"label\":\"Основная валюта\",\"tag\":\"SELECT\",\"bg\":\"rgb(255, 255, 255)\",\"border\":\"9px\"}],\"buttons\":[{\"text\":\"Сохранить изменения\",\"bg\":\"rgb(22, 140, 136)\",\"color\":\"rgb(6, 16, 15)\",\"border\":\"10px\"},{\"text\":\"Отменить\",\"bg\":\"rgb(255, 255, 255)\",\"color\":\"rgb(81, 97, 94)\",\"border\":\"10px\"},{\"text\":\"Сохранить\",\"bg\":\"rgb(22, 140, 136)\",\"color\":\"rgb(6, 16, 15)\",\"border\":\"10px\"}],\"url\":\"file:///home/sakura/.codex/worktrees/20261209-222954-3f486c0a/iFinance/work/task-001/web.html#settings\"}]"
+    },
+    {
+      "name": "mobile.html: нет горизонтального переполнения",
+      "status": "PASS",
+      "details": "{\"width\":390,\"height\":667,\"scrollWidth\":375,\"scrollHeight\":1321,\"horizontalOverflow\":false}"
+    },
+    {
+      "name": "mobile.html: монета загружена",
+      "status": "PASS",
+      "details": "{\"src\":\"coin.svg\",\"complete\":true,\"naturalWidth\":150}"
+    },
+    {
+      "name": "web.html: четыре названия разделов",
+      "status": "PASS",
+      "details": "{\"Главная\":true,\"История\":true,\"Графики\":true,\"Настройки и профиль\":true}"
+    },
+    {
+      "name": "web.html: все разделы активируются и показывают панель",
+      "status": "PASS",
+      "details": "[{\"section\":\"Главная\",\"found\":true,\"active\":\"page\",\"visiblePanel\":true,\"heading\":\"Главная\",\"fields\":[],\"buttons\":[{\"text\":\"Новая операция\",\"bg\":\"rgb(22, 140, 136)\",\"color\":\"rgb(6, 16, 15)\",\"border\":\"10px\"},{\"text\":\"Последние 7 дней⌄\",\"bg\":\"rgb(255, 255, 255)\",\"color\":\"rgb(117, 132, 129)\",\"border\":\"8px\"},{\"text\":\"Все операции  →\",\"bg\":\"rgb(255, 255, 255)\",\"color\":\"rgb(81, 97, 94)\",\"border\":\"10px\"}],\"url\":\"file:///home/sakura/.codex/worktrees/20261209-222954-3f486c0a/iFinance/work/task-001/web.html#home\"},{\"section\":\"История\",\"found\":true,\"active\":\"page\",\"visiblePanel\":true,\"heading\":\"История\",\"fields\":[{\"label\":\"Период\",\"tag\":\"INPUT\",\"bg\":\"rgb(255, 255, 255)\",\"border\":\"10px\"},{\"label\":\"Источник средств\",\"tag\":\"SELECT\",\"bg\":\"rgb(255, 255, 255)\",\"border\":\"10px\"},{\"label\":\"Категория\",\"tag\":\"SELECT\",\"bg\":\"rgb(255, 255, 255)\",\"border\":\"10px\"}],\"buttons\":[{\"text\":\"＋ Новая операция\",\"bg\":\"rgb(22, 140, 136)\",\"color\":\"rgb(6, 16, 15)\",\"border\":\"10px\"},{\"text\":\"Фильтры ⌄\",\"bg\":\"rgb(255, 255, 255)\",\"color\":\"rgb(81, 97, 94)\",\"border\":\"10px\"}],\"url\":\"file:///home/sakura/.codex/worktrees/20261209-222954-3f486c0a/iFinance/work/task-001/web.html#history\"},{\"section\":\"Графики\",\"found\":true,\"active\":\"page\",\"visiblePanel\":true,\"heading\":\"Графики\",\"fields\":[{\"label\":\"Период\",\"tag\":\"SELECT\",\"bg\":\"rgb(255, 255, 255)\",\"border\":\"10px\"}],\"buttons\":[{\"text\":\"Декабрь 2026⌄\",\"bg\":\"rgb(255, 255, 255)\",\"color\":\"rgb(81, 97, 94)\",\"border\":\"10px\"},{\"text\":\"Этот месяц⌄\",\"bg\":\"rgb(255, 255, 255)\",\"color\":\"rgb(117, 132, 129)\",\"border\":\"8px\"}],\"url\":\"file:///home/sakura/.codex/worktrees/20261209-222954-3f486c0a/iFinance/work/task-001/web.html#charts\"},{\"section\":\"Настройки и профиль\",\"found\":true,\"active\":\"page\",\"visiblePanel\":true,\"heading\":\"Настройки и профиль\",\"fields\":[{\"label\":\"Имя\",\"tag\":\"INPUT\",\"bg\":\"rgb(255, 255, 255)\",\"border\":\"9px\"},{\"label\":\"Электронная почта\",\"tag\":\"INPUT\",\"bg\":\"rgb(255, 255, 255)\",\"border\":\"9px\"},{\"label\":\"Основная валюта\",\"tag\":\"SELECT\",\"bg\":\"rgb(255, 255, 255)\",\"border\":\"9px\"}],\"buttons\":[{\"text\":\"Сохранить изменения\",\"bg\":\"rgb(22, 140, 136)\",\"color\":\"rgb(6, 16, 15)\",\"border\":\"10px\"},{\"text\":\"Отменить\",\"bg\":\"rgb(255, 255, 255)\",\"color\":\"rgb(81, 97, 94)\",\"border\":\"10px\"},{\"text\":\"Сохранить\",\"bg\":\"rgb(22, 140, 136)\",\"color\":\"rgb(6, 16, 15)\",\"border\":\"10px\"}],\"url\":\"file:///home/sakura/.codex/worktrees/20261209-222954-3f486c0a/iFinance/work/task-001/web.html#settings\"}]"
+    },
+    {
+      "name": "web.html: нет горизонтального переполнения",
+      "status": "PASS",
+      "details": "{\"width\":1365,\"height\":900,\"scrollWidth\":1350,\"scrollHeight\":1029,\"horizontalOverflow\":false}"
+    },
+    {
+      "name": "web.html: монета загружена",
+      "status": "PASS",
+      "details": "{\"src\":\"coin.svg\",\"complete\":true,\"naturalWidth\":150}"
+    },
+    {
+      "name": "mobile.html: акцент #168C88",
+      "status": "PASS",
+      "details": "#168C88"
+    },
+    {
+      "name": "web.html: акцент #168C88",
+      "status": "PASS",
+      "details": "#168C88"
+    },
+    {
+      "name": "approval.html: акцент #168C88",
+      "status": "PASS",
+      "details": "#168C88"
+    },
+    {
+      "name": "mobile.html: нижняя навигация",
+      "status": "PASS",
+      "details": "{\"label\":\"Разделы мобильной версии\",\"x\":0,\"y\":583,\"width\":375,\"height\":84,\"position\":\"fixed\"}"
+    },
+    {
+      "name": "web.html: боковая навигация",
+      "status": "PASS",
+      "details": "{\"label\":\"Разделы\",\"x\":18,\"y\":131,\"width\":207,\"height\":199,\"position\":\"static\"}"
+    },
+    {
+      "name": "web/mobile: одинаковые названия и оформление полей",
+      "status": "PASS",
+      "details": "{\"mobile\":[{\"label\":\"Имя\",\"tag\":\"INPUT\",\"bg\":\"rgb(255, 255, 255)\",\"border\":\"9px\"},{\"label\":\"Электронная почта\",\"tag\":\"INPUT\",\"bg\":\"rgb(255, 255, 255)\",\"border\":\"9px\"},{\"label\":\"Основная валюта\",\"tag\":\"SELECT\",\"bg\":\"rgb(255, 255, 255)\",\"border\":\"9px\"}],\"web\":[{\"label\":\"Имя\",\"tag\":\"INPUT\",\"bg\":\"rgb(255, 255, 255)\",\"border\":\"9px\"},{\"label\":\"Электронная почта\",\"tag\":\"INPUT\",\"bg\":\"rgb(255, 255, 255)\",\"border\":\"9px\"},{\"label\":\"Основная валюта\",\"tag\":\"SELECT\",\"bg\":\"rgb(255, 255, 255)\",\"border\":\"9px\"}]}"
+    },
+    {
+      "name": "web/mobile: одинаковые кнопки настроек",
+      "status": "PASS",
+      "details": "{\"mobile\":[{\"text\":\"Сохранить изменения\",\"bg\":\"rgb(22, 140, 136)\",\"color\":\"rgb(6, 16, 15)\",\"border\":\"10px\"},{\"text\":\"Отменить\",\"bg\":\"rgb(255, 255, 255)\",\"color\":\"rgb(81, 97, 94)\",\"border\":\"10px\"},{\"text\":\"Сохранить\",\"bg\":\"rgb(22, 140, 136)\",\"color\":\"rgb(6, 16, 15)\",\"border\":\"10px\"}],\"web\":[{\"text\":\"Сохранить изменения\",\"bg\":\"rgb(22, 140, 136)\",\"color\":\"rgb(6, 16, 15)\",\"border\":\"10px\"},{\"text\":\"Отменить\",\"bg\":\"rgb(255, 255, 255)\",\"color\":\"rgb(81, 97, 94)\",\"border\":\"10px\"},{\"text\":\"Сохранить\",\"bg\":\"rgb(22, 140, 136)\",\"color\":\"rgb(6, 16, 15)\",\"border\":\"10px\"}]}"
+    },
+    {
+      "name": "один файл знака во всех макетах",
+      "status": "PASS",
+      "details": "{\"mobile\":{\"src\":\"coin.svg\",\"complete\":true,\"naturalWidth\":150},\"web\":{\"src\":\"coin.svg\",\"complete\":true,\"naturalWidth\":150},\"approval\":{\"src\":\"coin.svg\",\"complete\":true,\"naturalWidth\":150}}"
+    },
+    {
+      "name": "ошибки консоли отсутствуют",
+      "status": "PASS",
+      "details": "[]"
+    }
+  ]
+}

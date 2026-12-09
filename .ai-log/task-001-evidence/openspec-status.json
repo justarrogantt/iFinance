@@ -1,0 +1,104 @@
+{
+  "changeName": "task-001-section-mockups",
+  "schemaName": "spec-driven",
+  "planningHome": {
+    "kind": "repo",
+    "root": "/home/sakura/.codex/worktrees/20261209-222954-3f486c0a/iFinance",
+    "changesDir": "/home/sakura/.codex/worktrees/20261209-222954-3f486c0a/iFinance/openspec/changes",
+    "defaultSchema": "spec-driven"
+  },
+  "changeRoot": "/home/sakura/.codex/worktrees/20261209-222954-3f486c0a/iFinance/openspec/changes/task-001-section-mockups",
+  "artifactPaths": {
+    "proposal": {
+      "outputPath": "proposal.md",
+      "resolvedOutputPath": "/home/sakura/.codex/worktrees/20261209-222954-3f486c0a/iFinance/openspec/changes/task-001-section-mockups/proposal.md",
+      "existingOutputPaths": [
+        "/home/sakura/.codex/worktrees/20261209-222954-3f486c0a/iFinance/openspec/changes/task-001-section-mockups/proposal.md"
+      ]
+    },
+    "specs": {
+      "outputPath": "specs/**/*.md",
+      "resolvedOutputPath": "/home/sakura/.codex/worktrees/20261209-222954-3f486c0a/iFinance/openspec/changes/task-001-section-mockups/specs/**/*.md",
+      "existingOutputPaths": [
+        "/home/sakura/.codex/worktrees/20261209-222954-3f486c0a/iFinance/openspec/changes/task-001-section-mockups/specs/section-mockups/spec.md"
+      ]
+    },
+    "design": {
+      "outputPath": "design.md",
+      "resolvedOutputPath": "/home/sakura/.codex/worktrees/20261209-222954-3f486c0a/iFinance/openspec/changes/task-001-section-mockups/design.md",
+      "existingOutputPaths": [
+        "/home/sakura/.codex/worktrees/20261209-222954-3f486c0a/iFinance/openspec/changes/task-001-section-mockups/design.md"
+      ]
+    },
+    "tasks": {
+      "outputPath": "tasks.md",
+      "resolvedOutputPath": "/home/sakura/.codex/worktrees/20261209-222954-3f486c0a/iFinance/openspec/changes/task-001-section-mockups/tasks.md",
+      "existingOutputPaths": [
+        "/home/sakura/.codex/worktrees/20261209-222954-3f486c0a/iFinance/openspec/changes/task-001-section-mockups/tasks.md"
+      ]
+    }
+  },
+  "isPlanningComplete": true,
+  "isComplete": true,
+  "applyRequires": [
+    "tasks"
+  ],
+  "nextSteps": [
+    "All planning artifacts are complete. Run openspec instructions apply --change \"task-001-section-mockups\" --json to inspect implementation progress."
+  ],
+  "actionContext": {
+    "mode": "repo-local",
+    "sourceOfTruth": "repo",
+    "planningArtifacts": [
+      "proposal",
+      "specs",
+      "design",
+      "tasks"
+    ],
+    "linkedContext": [],
+    "allowedEditRoots": [
+      "/home/sakura/.codex/worktrees/20261209-222954-3f486c0a/iFinance"
+    ],
+    "requiresAffectedAreaSelection": false,
+    "constraints": [
+      "Repo-local change artifacts and implementation edits are scoped to this project."
+    ]
+  },
+  "artifacts": [
+    {
+      "id": "proposal",
+      "outputPath": "proposal.md",
+      "status": "done",
+      "requires": []
+    },
+    {
+      "id": "specs",
+      "outputPath": "specs/**/*.md",
+      "status": "done",
+      "requires": [
+        "proposal"
+      ]
+    },
+    {
+      "id": "design",
+      "outputPath": "design.md",
+      "status": "done",
+      "requires": [
+        "proposal"
+      ]
+    },
+    {
+      "id": "tasks",
+      "outputPath": "tasks.md",
+      "status": "done",
+      "requires": [
+        "specs",
+        "design"
+      ]
+    }
+  ],
+  "root": {
+    "path": "/home/sakura/.codex/worktrees/20261209-222954-3f486c0a/iFinance",
+    "source": "nearest"
+  }
+}
