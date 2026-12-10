@@ -1,0 +1,7 @@
+ADB target emulator-5554 emu avd name: Pixel_6a_agent_test
+Android release: 17
+Boot completed: 1
+ADB product/model props: sdk_gphone64_x86_64
+Display: 1080x2400, density 420
+App org.ifinance.ifinance is not currently installed.
+Thorium CDP: http://127.0.0.1:9228/json/version responsive. Active page was chrome://intro/ at inspection; browser process is task-owned with isolated temporary profile.

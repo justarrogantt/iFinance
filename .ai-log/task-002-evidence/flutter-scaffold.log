@@ -1,0 +1,36 @@
+
+Unhandled exception:
+FileSystemException: Failed to set file modification time, path = '/home/sakura/.dart-tool/dart-flutter-telemetry-session.json' (OS Error: Read-only file system, errno = 30)
+#0      _File.setLastModifiedSync (dart:io/file_impl.dart:553:7)
+#1      ForwardingFile.setLastModifiedSync (package:file/src/forwarding/forwarding_file.dart:64:55)
+#2      UserProperty.getSessionId (package:unified_analytics/src/user_property.dart:74:19)
+#3      UserProperty._toMap (package:unified_analytics/src/user_property.dart:153:19)
+#4      UserProperty.preparePayload (package:unified_analytics/src/user_property.dart:90:27)
+#5      generateRequestBody (package:unified_analytics/src/utils.dart:108:35)
+#6      AnalyticsImpl.send (package:unified_analytics/src/analytics.dart:633:18)
+#7      _handleToolErrorImpl (package:flutter_tools/runner.dart:249:23)
+#8      _handleToolError (package:flutter_tools/runner.dart:173:40)
+#9      run.<anonymous closure>.<anonymous closure> (package:flutter_tools/runner.dart:120:18)
+<asynchronous suspension>
+#10     AppContext.run.<anonymous closure> (package:flutter_tools/src/base/context.dart:154:19)
+<asynchronous suspension>
+#11     main (package:flutter_tools/executable.dart:103:3)
+<asynchronous suspension>
+
+Unhandled exception:
+FileSystemException: Failed to set file modification time, path = '/home/sakura/.dart-tool/dart-flutter-telemetry-session.json' (OS Error: Read-only file system, errno = 30)
+#0      _File.setLastModifiedSync (dart:io/file_impl.dart:553:7)
+#1      ForwardingFile.setLastModifiedSync (package:file/src/forwarding/forwarding_file.dart:64:55)
+#2      UserProperty.getSessionId (package:unified_analytics/src/user_property.dart:74:19)
+#3      UserProperty._toMap (package:unified_analytics/src/user_property.dart:153:19)
+#4      UserProperty.preparePayload (package:unified_analytics/src/user_property.dart:90:27)
+#5      generateRequestBody (package:unified_analytics/src/utils.dart:108:35)
+#6      AnalyticsImpl.send (package:unified_analytics/src/analytics.dart:633:18)
+#7      _handleToolErrorImpl (package:flutter_tools/runner.dart:249:23)
+#8      _handleToolError (package:flutter_tools/runner.dart:173:40)
+#9      run.<anonymous closure>.<anonymous closure> (package:flutter_tools/runner.dart:120:18)
+<asynchronous suspension>
+#10     AppContext.run.<anonymous closure> (package:flutter_tools/src/base/context.dart:154:19)
+<asynchronous suspension>
+#11     main (package:flutter_tools/executable.dart:103:3)
+<asynchronous suspension>

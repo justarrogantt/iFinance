@@ -1,0 +1,6 @@
+Preflight environment: 2026-12-09 22:42 +05:00
+ADB: Android Debug Bridge 1.0.41, version 37.0.1-15733141; adb devices -l initially returned an empty device list.
+Configured AVDs: AquaFieldWear4, Pixel_6a, Pixel_6a_agent_test.
+Thorium: /usr/bin/thorium-browser; version 138.0.7204.303 stable.
+Chromedriver: /opt/thorium-browser/chromedriver exists.
+Initial local process inspection did not identify an emulator or Thorium process.

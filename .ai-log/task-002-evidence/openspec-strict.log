@@ -1,0 +1,5 @@
+npm notice run npx
+npm notice run 'openspec' validate --all --strict --no-interactive
+✓ change/task-001-section-mockups
+✓ change/task-002-client-navigation
+Totals: 2 passed, 0 failed (2 items)
