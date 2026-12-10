@@ -1,0 +1,30 @@
+{
+  "browser": "Thorium 138.0.7204.303; sandbox enabled",
+  "url": "http://127.0.0.1:8765/",
+  "viewports": [
+    {
+      "name": "mobile",
+      "width": 390,
+      "height": 667,
+      "sections": [
+        "home",
+        "history",
+        "charts",
+        "settings",
+        "home-return"
+      ]
+    },
+    {
+      "name": "desktop",
+      "width": 1365,
+      "height": 900,
+      "sections": [
+        "home",
+        "history",
+        "charts",
+        "settings",
+        "home-return"
+      ]
+    }
+  ]
+}

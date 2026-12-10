@@ -1,0 +1,52 @@
+{
+  "device": "emulator-5554 / Pixel_6a_agent_test",
+  "package": "org.ifinance.ifinance",
+  "screen": "1080x2400 @ 420 dpi",
+  "taps": [
+    {
+      "section": "Главная",
+      "tap": [
+        148,
+        2215
+      ],
+      "heading_visible": true,
+      "history_placeholder_visible": false
+    },
+    {
+      "section": "История",
+      "tap": [
+        410,
+        2215
+      ],
+      "heading_visible": true,
+      "history_placeholder_visible": true
+    },
+    {
+      "section": "Графики",
+      "tap": [
+        670,
+        2215
+      ],
+      "heading_visible": true,
+      "history_placeholder_visible": false
+    },
+    {
+      "section": "Настройки и профиль",
+      "tap": [
+        930,
+        2215
+      ],
+      "heading_visible": true,
+      "history_placeholder_visible": false
+    },
+    {
+      "section": "Главная",
+      "tap": [
+        148,
+        2215
+      ],
+      "heading_visible": true,
+      "history_placeholder_visible": false
+    }
+  ]
+}

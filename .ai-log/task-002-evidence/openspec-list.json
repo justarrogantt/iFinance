@@ -1,0 +1,22 @@
+{
+  "changes": [
+    {
+      "name": "task-001-section-mockups",
+      "completedTasks": 3,
+      "totalTasks": 3,
+      "lastModified": "2026-12-09T17:41:04.270Z",
+      "status": "complete"
+    },
+    {
+      "name": "task-002-client-navigation",
+      "completedTasks": 0,
+      "totalTasks": 6,
+      "lastModified": "2026-12-09T17:41:04.270Z",
+      "status": "in-progress"
+    }
+  ],
+  "root": {
+    "path": "/home/sakura/.codex/worktrees/20261209-224104-ea0f31a2/iFinance",
+    "source": "nearest"
+  }
+}

@@ -1,0 +1,2 @@
+2026-12-09 22:42 +05:00
+ADB 1.0.41 is installed and reachable, but `adb devices -l` returned no attached devices. Configured AVDs include Pixel_6a_agent_test. Thorium is installed at /usr/bin/thorium-browser (138.0.7204.303); chromedriver exists at /opt/thorium-browser/chromedriver. No running emulator or Thorium process was found at preflight. See preflight.txt for captured command results.

@@ -1,0 +1,3 @@
+Preliminary flutter analyze failed before fixes with 8 errors:
+- integration_test/navigation_test.dart: ValueKey and Text unresolved (missing material.dart import)
+- test/widget_test.dart: TestFlutterView.setPhysicalSize and setDevicePixelRatio undefined (use property setters instead)
